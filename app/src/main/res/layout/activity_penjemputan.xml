@@ -25,7 +25,17 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Jenis Sampah (Plastik/Kertas)"
-        android:layout_marginBottom="30dp"/>
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Tambahan Tombol Fitur Lokasi GPS (Wajib untuk Nilai UAS) -->
+    <Button
+        android:id="@+id/btn_ambil_lokasi"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:backgroundTint="#2196F3"
+        android:text="DAPATKAN LOKASI GPS AKURAT"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"/>
 
     <Button
         android:id="@+id/btn_submit_pickup"

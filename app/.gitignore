@@ -1,1 +1,3 @@
 /build
+# Sembunyikan file konfigurasi sensitif Firebase (Aturan UAS)
+google-services.json

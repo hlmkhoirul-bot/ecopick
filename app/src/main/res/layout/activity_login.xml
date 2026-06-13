@@ -7,6 +7,7 @@
     android:gravity="center_vertical"
     android:background="#FFFFFF">
 
+    <!-- Judul Halaman -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -16,28 +17,71 @@
         android:textColor="#2E7D32"
         android:layout_marginBottom="40dp"/>
 
+    <!-- Input Email -->
     <EditText
         android:id="@+id/et_login_email"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Email atau Nomor HP"
+        android:hint="Email"
         android:inputType="textEmailAddress"
         android:layout_marginBottom="15dp"/>
 
+    <!-- Input Password -->
     <EditText
         android:id="@+id/et_login_pass"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Password"
         android:inputType="textPassword"
-        android:layout_marginBottom="30dp"/>
+        android:layout_marginBottom="10dp"/>
 
+    <!-- Tombol Lupa Password -->
+    <TextView
+        android:id="@+id/tv_lupa_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lupa Password?"
+        android:textColor="#757575"
+        android:textSize="14sp"
+        android:layout_gravity="end"
+        android:layout_marginBottom="25dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- Tombol Masuk Sekarang -->
     <Button
         android:id="@+id/btn_login_submit"
         android:layout_width="match_parent"
         android:layout_height="60dp"
         android:backgroundTint="#4CAF50"
         android:text="MASUK SEKARANG"
-        android:textColor="#FFFFFF" />
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <!-- Navigasi Tambahan Kembali ke Daftar -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Belum punya akun? "
+            android:textColor="#757575"/>
+
+        <TextView
+            android:id="@+id/tv_pindah_daftar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daftar"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
 
 </LinearLayout>

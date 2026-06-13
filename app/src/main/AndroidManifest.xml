@@ -1,30 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.ecopick_penjemputan_sampah"> <application
-    android:allowBackup="true"
-    android:icon="@mipmap/ic_launcher"
-    android:label="EcoPick"
-    android:roundIcon="@mipmap/ic_launcher_round"
-    android:supportsRtl="true"
-    android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+    package="com.example.ecopick_penjemputan_sampah">
 
-    <activity
-        android:name=".MainActivity"
-        android:exported="true">
-        <intent-filter>
-            <action android:name="android.intent.action.MAIN" />
-            <category android:name="android.intent.category.LAUNCHER" />
-        </intent-filter>
-    </activity>
+    <!-- Tambahan Izin GPS (Wajib untuk Kriteria Fitur Hardware & Lokasi UAS) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
-    <activity
-        android:name=".Main_login"
-        android:exported="false" />
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="EcoPick"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
 
-    <activity
-        android:name=".Main_penjemputan"
-        android:exported="false" />
+        <activity
+            android:name="views.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
 
-</application>
+        <activity
+            android:name="views.Main_login"
+            android:exported="false" />
+
+        <activity
+            android:name="views.Main_penjemputan"
+            android:exported="false" />
+
+    </application>
 
 </manifest>
